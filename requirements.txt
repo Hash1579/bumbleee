@@ -1,0 +1,31 @@
+# Bumblebee — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── UI Framework ──────────────────────────────────────────────────────────────
+PyQt6>=6.6.0
+
+# ── Serial Communication ──────────────────────────────────────────────────────
+pyserial>=3.5
+
+# ── ESP32 Direct Flash ────────────────────────────────────────────────────────
+esptool>=4.7.0
+
+# ── Graph Widgets (Block 4 dashboard) ────────────────────────────────────────
+# Optional — if not installed, graph widgets show a placeholder label.
+# Required for live data plotting.
+pyqtgraph>=0.13.0
+
+# ── Packaging (produce Windows .exe) ─────────────────────────────────────────
+# Only needed when building a standalone executable.
+# pyinstaller>=6.0.0
+
+# ── Notes ─────────────────────────────────────────────────────────────────────
+# arduino-cli is NOT a Python package — download the binary separately:
+#   https://arduino.github.io/arduino-cli/latest/installation/
+# Place arduino-cli.exe in:  tools/arduino-cli/arduino-cli.exe
+#
+# After installing Python deps, install board cores once:
+#   tools\arduino-cli\arduino-cli.exe core update-index
+#   tools\arduino-cli\arduino-cli.exe core install arduino:avr
+#   tools\arduino-cli\arduino-cli.exe core install esp32:esp32 \
+#     --additional-urls https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
